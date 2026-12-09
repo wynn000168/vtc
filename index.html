@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The Clock Check is a bilingual cybersecurity health check for Hong Kong SMEs. Answer practical questions, then leave with a score and a prioritised list. No account. Answers stay in the browser."
+    />
+    <meta name="theme-color" content="#1b1814" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,450;0,6..72,550;0,6..72,650;1,6..72,450&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Clock Check" />
+    <link rel="apple-touch-icon" href="./favicon.svg" />
+    <title>The Clock Check</title>
+    <script>
+      try {
+        var stored = sessionStorage.getItem("clock-check-lang");
+        if (stored === "zh-Hant") document.documentElement.lang = "zh-Hant";
+        if (stored === "en") document.documentElement.lang = "en";
+      } catch (e) {}
+      // If a host rewrites /check or /report onto this file, move into the hash route.
+      try {
+        var path = location.pathname.replace(/\/index\.html$/, "");
+        var route = path.match(/\/(check|report)$/);
+        if (route && location.hash.indexOf("#/") !== 0) {
+          var base = path.slice(0, -route[0].length);
+          location.replace((base || "") + "/#" + route[0]);
+        }
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-BYd42xsS.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bk3PQBEU.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

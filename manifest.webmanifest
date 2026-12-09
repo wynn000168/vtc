@@ -1,0 +1,19 @@
+{
+  "name": "The Clock Check",
+  "short_name": "Clock Check",
+  "description": "Bilingual cybersecurity health check for Hong Kong SMEs.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1b1814",
+  "theme_color": "#1b1814",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
